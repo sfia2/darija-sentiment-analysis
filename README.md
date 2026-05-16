@@ -11,13 +11,12 @@ A sentiment analysis model for Moroccan Darija (Arabic dialect) using deep learn
 
 ## How to Run
 ```bash
-pip install -r requirements.txt
 python app.py
 ```
 
 ## Model
 Built with Keras for sentiment classification of Darija text.
-#demo
+## demo
 
 
 https://github.com/user-attachments/assets/89180212-75fd-4a09-a5a2-fd98d32f3782
