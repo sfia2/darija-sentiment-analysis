@@ -1,0 +1,17 @@
+# Large model files
+*.keras
+*.pickle
+*.pkl
+
+# Screenshots (probably don't belong in repo)
+Screenshot*.png
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
